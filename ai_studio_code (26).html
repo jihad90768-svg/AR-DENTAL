@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Dental South Banasree | Best Dental Clinic in Dhaka</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="AR Dental South Banasree offers premium dental care. Best Dental Clinic in South Banasree for Root Canal, Filling, and Whitening.">
+    
+    <!-- Fonts & CSS Frameworks -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Sticky Header Shadow on Scroll */
+        .header-scrolled {
+            box-shadow: 0 4px 20px -5px rgba(0, 0, 0, 0.1);
+            padding-top: 0.5rem !important;
+            padding-bottom: 0.5rem !important;
+            background-color: rgba(255, 255, 255, 0.95);
+        }
+
+        .btn-premium {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-premium:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(14, 165, 233, 0.3);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+
+        .service-card {
+            transition: all 0.4s ease;
+        }
+        .service-card:hover {
+            border-color: #0ea5e9;
+            background: white;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800" x-data="{ mobileMenu: false }">
+
+    <!-- Navigation (Sticky Fix) -->
+    <nav id="main-nav" class="fixed w-full top-0 z-[100] bg-white/80 backdrop-blur-md transition-all duration-300 py-4 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-tooth text-sky-500 text-3xl"></i>
+                <span class="text-2xl font-extrabold tracking-tight text-slate-900">AR DENTAL<span class="text-sky-500 text-xs block font-bold tracking-widest uppercase">South Banasree</span></span>
+            </div>
+            
+            <div class="hidden md:flex space-x-10 font-semibold text-slate-600">
+                <a href="#home" class="hover:text-sky-500 transition">Home</a>
+                <a href="#services" class="hover:text-sky-500 transition">Services</a>
+                <a href="#about" class="hover:text-sky-500 transition">Why Us</a>
+                <a href="#appointment" class="hover:text-sky-500 transition">Appointment</a>
+            </div>
+
+            <div class="hidden md:block">
+                <a href="tel:+8801957558665" class="bg-sky-500 text-white px-6 py-2.5 rounded-full font-bold shadow-lg hover:bg-sky-600 transition flex items-center gap-2">
+                    <i class="fa-solid fa-phone"></i> 01957-558665
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button @click="mobileMenu = !mobileMenu" class="md:hidden text-slate-900">
+                <i class="fa-solid fa-bars-staggered text-2xl" x-show="!mobileMenu"></i>
+                <i class="fa-solid fa-xmark text-2xl" x-show="mobileMenu"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div x-show="mobileMenu" x-transition class="md:hidden bg-white border-t px-6 py-6 flex flex-col gap-4 shadow-xl">
+            <a href="#home" @click="mobileMenu = false" class="font-bold text-lg">Home</a>
+            <a href="#services" @click="mobileMenu = false" class="font-bold text-lg">Services</a>
+            <a href="#about" @click="mobileMenu = false" class="font-bold text-lg">Why Us</a>
+            <a href="#appointment" @click="mobileMenu = false" class="font-bold text-sky-600">Book Appointment</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Improved Layout) -->
+    <section id="home" class="hero-gradient pt-32 pb-20 lg:pt-48 lg:pb-40 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <div class="inline-block bg-sky-100 text-sky-600 px-4 py-1.5 rounded-full text-sm font-bold uppercase tracking-wide mb-6">
+                    Professional Dental Care in Dhaka
+                </div>
+                <h1 class="text-4xl md:text-6xl font-black text-slate-900 leading-tight">
+                    Best Dental Clinic in <br><span class="text-sky-500">South Banasree, Dhaka</span>
+                </h1>
+                <p class="mt-8 text-lg text-slate-600 leading-relaxed max-w-lg">
+                    Experience world-class dentistry with the latest technology. We provide painless, affordable, and high-quality dental solutions for your bright smile.
+                </p>
+                <div class="mt-10 flex flex-wrap gap-5">
+                    <a href="#appointment" class="btn-premium bg-slate-900 text-white px-8 py-4 rounded-xl font-bold text-lg flex items-center gap-3">
+                        Book Appointment <i class="fa-solid fa-calendar-check"></i>
+                    </a>
+                    <a href="tel:+8801957558665" class="btn-premium bg-white border-2 border-sky-500 text-sky-500 px-8 py-4 rounded-xl font-bold text-lg flex items-center gap-3">
+                        Call Now <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+                
+                <!-- Trust Stats -->
+                <div class="mt-12 flex gap-10 border-t border-slate-200 pt-8">
+                    <div><p class="text-2xl font-black text-slate-900">2000+</p><p class="text-sm text-slate-500">Happy Patients</p></div>
+                    <div><p class="text-2xl font-black text-slate-900">10+</p><p class="text-sm text-slate-500">Years Exp.</p></div>
+                    <div><p class="text-2xl font-black text-slate-900">4.9/5</p><p class="text-sm text-slate-500">Google Rating</p></div>
+                </div>
+            </div>
+
+            <div class="relative lg:block" data-aos="zoom-in">
+                <div class="relative z-10 rounded-[2rem] overflow-hidden shadow-2xl border-[12px] border-white">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800" alt="Premium Dental Clinic" class="w-full h-full object-cover">
+                </div>
+                <!-- Gradient Decor -->
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-sky-200/50 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-emerald-200/50 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4">Our Professional Services</h2>
+                <div class="w-20 h-1.5 bg-sky-500 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="service-card p-8 bg-slate-50 border border-slate-100 rounded-3xl" data-aos="fade-up">
+                    <div class="w-14 h-14 bg-sky-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-sky-100">
+                        <i class="fa-solid fa-stethoscope text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">General Checkup</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Regular digital examinations to maintain perfect oral health.</p>
+                </div>
+
+                <div class="service-card p-8 bg-slate-50 border border-slate-100 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-sky-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-sky-100">
+                        <i class="fa-solid fa-tooth text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Root Canal</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Save your natural teeth with our painless rotary RCT procedure.</p>
+                </div>
+
+                <div class="service-card p-8 bg-slate-50 border border-slate-100 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-sky-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-sky-100">
+                        <i class="fa-solid fa-sparkles text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Teeth Whitening</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Brighten your smile instantly with professional laser whitening.</p>
+                </div>
+
+                <div class="service-card p-8 bg-slate-50 border border-slate-100 rounded-3xl" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-sky-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-sky-100">
+                        <i class="fa-solid fa-shield-virus text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Dental Filling</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">High-quality composite fillings that look exactly like your teeth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="about" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-4xl font-black text-slate-900 mb-8 leading-tight">Why Choose AR Dental for <br>Your Oral Care?</h2>
+                <ul class="space-y-6">
+                    <li class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-lg"><i class="fa-solid fa-check"></i></div>
+                        <div><h4 class="font-bold text-lg">Experienced Dental Specialists</h4><p class="text-slate-600">Skilled doctors with 10+ years of clinical experience.</p></div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-lg"><i class="fa-solid fa-check"></i></div>
+                        <div><h4 class="font-bold text-lg">Strict Sterilization Protocol</h4><p class="text-slate-600">100% hygienic environment and autocalved equipment.</p></div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-lg"><i class="fa-solid fa-check"></i></div>
+                        <div><h4 class="font-bold text-lg">Affordable Treatment</h4><p class="text-slate-600">Premium dental care at prices that fit your budget.</p></div>
+                    </li>
+                </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-6" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=400" class="rounded-3xl shadow-lg mt-8" alt="Clinic Interior">
+                <img src="https://images.unsplash.com/photo-1445527815219-ecbfec67492e?auto=format&fit=crop&q=80&w=400" class="rounded-3xl shadow-lg" alt="Sterilized Equipment">
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment (WhatsApp Form Fix) -->
+    <section id="appointment" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-slate-900 rounded-[3rem] p-10 md:p-16 text-white text-center shadow-2xl relative overflow-hidden">
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-5xl font-black mb-6">Book Your Appointment</h2>
+                    <p class="text-slate-400 mb-10 max-w-xl mx-auto">Fill in your details and click submit. You will be redirected to WhatsApp to confirm your visit.</p>
+                    
+                    <!-- WhatsApp Form (2 Fields Only) -->
+                    <form onsubmit="sendToWhatsApp(event)" class="max-w-md mx-auto space-y-4 text-left">
+                        <div>
+                            <label class="block text-sm font-bold mb-2 ml-2">Patient Name</label>
+                            <input type="text" id="patientName" placeholder="Enter full name" required 
+                                class="w-full bg-white/10 border border-white/20 p-4 rounded-2xl text-white focus:outline-sky-500 backdrop-blur-md">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2 ml-2">Mobile Number</label>
+                            <input type="tel" id="patientPhone" placeholder="01XXX-XXXXXX" required 
+                                class="w-full bg-white/10 border border-white/20 p-4 rounded-2xl text-white focus:outline-sky-500 backdrop-blur-md">
+                        </div>
+                        <button type="submit" class="w-full bg-sky-500 text-white py-5 rounded-2xl font-black text-lg hover:bg-sky-400 transition shadow-xl mt-4 flex items-center justify-center gap-3">
+                            Submit via WhatsApp <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Map -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-3 gap-12">
+            <div class="lg:col-span-1 space-y-8">
+                <h3 class="text-3xl font-black text-slate-900">Visit Our Clinic</h3>
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-location-dot text-xl"></i></div>
+                    <div><p class="font-bold">Clinic Address</p><p class="text-slate-500 text-sm">House No 111, Block E, South Banasree, 8 Number CNG Stand, Dhaka 1219</p></div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-clock text-xl"></i></div>
+                    <div><p class="font-bold">Working Hours</p><p class="text-slate-500 text-sm">Sat - Thu: 4:00 PM - 10:00 PM<br><span class="text-rose-500">Friday: By Appointment Only</span></p></div>
+                </div>
+            </div>
+            <div class="lg:col-span-2 h-[400px] rounded-3xl overflow-hidden shadow-xl">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.983944365745!2d90.4398327!3d23.7479532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8045688536f%3A0xc6a87c1265882650!2sAR%20Dental%20South%20Banasree!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col items-center text-center">
+            <div class="flex items-center gap-2 mb-6">
+                <i class="fa-solid fa-tooth text-sky-500 text-4xl"></i>
+                <span class="text-3xl font-black">AR DENTAL</span>
+            </div>
+            <p class="text-slate-500 max-w-lg mb-10">Leading dental clinic in South Banasree, committed to providing excellence in oral healthcare for our community.</p>
+            <div class="flex gap-6 mb-16">
+                <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-sky-500 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-sky-500 transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/8801957558665" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-emerald-500 transition"><i class="fa-brands fa-whatsapp text-xl"></i></a>
+            </div>
+            <div class="w-full border-t border-white/5 pt-8 text-slate-600 text-sm">
+                &copy; 2024 AR Dental South Banasree. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating UI -->
+    <div class="fixed bottom-6 right-6 flex flex-col gap-4 z-[99]">
+        <a href="https://wa.me/8801957558665" class="w-14 h-14 bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition duration-300">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="tel:+8801957558665" class="w-14 h-14 bg-sky-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition duration-300">
+            <i class="fa-solid fa-phone text-xl"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        // Header Scroll Logic
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('header-scrolled');
+            } else {
+                nav.classList.remove('header-scrolled');
+            }
+        });
+
+        // WhatsApp Form Logic
+        function sendToWhatsApp(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('patientName').value;
+            const phone = document.getElementById('patientPhone').value;
+            const whatsappNumber = "8801957558665";
+            
+            const message = `Hello AR Dental South Banasree,%0A%0AI want to book an appointment.%0A%0AName: ${name}%0APhone: ${phone}%0A%0APlease contact me.`;
+            
+            const waUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+            window.open(waUrl, '_blank');
+        }
+    </script><style>
+/* Fix missing icon in Teeth Whitening card */
+.fa-sparkles:before{
+    content: "\f005"; /* star icon fallback */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+</style>
+</body>
+</html>
